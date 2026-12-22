@@ -1,0 +1,1 @@
+Run 2: 10 epochs, official test accuracy 59.81%
